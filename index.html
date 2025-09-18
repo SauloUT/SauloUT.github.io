@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CV — Saulo Santiago Galindo</title>
+  <style>
+    :root{
+      --bg:#0b1220;
+      --card:#0f1724;
+      --muted:#9aa4b2;
+      --accent:#06b6d4;
+      --glass: rgba(255,255,255,0.03);
+      --radius:12px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:linear-gradient(180deg,var(--bg), #071022 85%);
+      color:#e6eef6;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:28px;
+    }
+    .container{
+      max-width:900px;
+      margin:0 auto;
+      display:grid;
+      grid-template-columns: 1fr 320px;
+      gap:22px;
+      align-items:start;
+    }
+    .card{
+      background:var(--card);
+      border-radius:var(--radius);
+      padding:20px;
+      box-shadow: 0 6px 18px rgba(2,6,23,0.6);
+      border:1px solid rgba(255,255,255,0.03);
+    }
+    header.profile{
+      display:flex;
+      gap:18px;
+      align-items:center;
+    }
+    .avatar{
+      width:86px;height:86px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:28px;color:#041021;
+    }
+    h1{margin:0;font-size:22px}
+    .role{color:var(--muted);font-size:13px;margin-top:6px}
+    .section-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+    .section-title h3{margin:0;font-size:14px}
+    .muted{color:var(--muted);font-size:13px}
+    p{line-height:1.45}
+    .sidebar .info{display:flex;flex-direction:column;gap:10px}
+    .chip{background:var(--glass);padding:8px;border-radius:10px;font-size:13px;display:flex;align-items:center;gap:6px}
+    .skill-list{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{padding:6px 10px;border-radius:999px;background:rgba(255,255,255,0.03);font-size:13px}
+    .item{margin-bottom:14px}
+    .item h4{margin:0;font-size:15px}
+    .item .meta{font-size:13px;color:var(--muted);margin-bottom:6px}
+    .bullets{margin:8px 0 0 18px}
+    @media (max-width:880px){
+      .container{grid-template-columns:1fr;}
+      .sidebar{order:2}
+    }
+    @media print{
+      body{background:white;color:black}
+      .card{box-shadow:none;border:none;background:white}
+    }
+    .icon{width:16px;height:16px;fill:var(--accent)}
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <header class="profile">
+        <div class="avatar">SS</div>
+        <div style="flex:1">
+          <h1>Saulo Santiago Galindo</h1>
+          <div class="role">Estudiante de Ingeniería en Desarrollo y Gestión de Software — Monterrey, Nuevo León</div>
+        </div>
+      </header>
+      <section style="margin-top:18px">
+        <div class="section-title"><h3>Perfil</h3></div>
+        <p class="muted">Estudiante desde 2022 de Ingeniería en Desarrollo y Gestión de Software con interés en el desarrollo de aplicaciones, automatización y sistemas embebidos. Ha participado en proyectos integradores orientados a soluciones reales: gestión de almacén y un sistema de riego automático. Busca oportunidades para aplicar y ampliar habilidades técnicas en proyectos de software y hardware.</p>
+      </section>
+      <section style="margin-top:18px">
+        <div class="section-title"><h3>Educación</h3></div>
+        <div class="item">
+          <h4>Ingeniería en Desarrollo y Gestión de Software</h4>
+          <div class="meta">Institución educativa — 2022 — presente</div>
+          <div class="muted">Materias relevantes: Programación, Bases de datos, Sistemas embebidos, Arquitectura de software, Redes.</div>
+        </div>
+      </section>
+      <section style="margin-top:18px">
+        <div class="section-title"><h3>Experiencia (Proyectos integradores)</h3></div>
+        <div class="item">
+          <h4>Software de almacén</h4>
+          <div class="meta">Proyecto integrador — Desarrollo de sistema de control de inventarios</div>
+          <ul class="bullets muted">
+            <li>Diseño e implementación de la estructura de base de datos para el control de productos, entradas y salidas.</li>
+            <li>Interfaz web para registrar, buscar y actualizar productos; funciones de reporte de stock.</li>
+            <li>Trabajo en equipo: planificación de tareas, control de versiones y pruebas.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <h4>Sistema de riego automático</h4>
+          <div class="meta">Proyecto integrador — Sistema embebido + software de control</div>
+          <ul class="bullets muted">
+            <li>Integración de sensores de humedad y actuadores para el riego controlado por condiciones ambientales.</li>
+            <li>Desarrollo de lógica de control, programación de microcontrolador y dashboard básico para monitoreo.</li>
+            <li>Documentación del proyecto y presentación final ante el jurado académico.</li>
+          </ul>
+        </div>
+      </section>
+      <section style="margin-top:18px">
+        <div class="section-title"><h3>Habilidades</h3></div>
+        <div class="skill-list">
+          <div class="skill">HTML</div>
+          <div class="skill">CSS / Tailwind</div>
+          <div class="skill">JavaScript</div>
+          <div class="skill">React</div>
+          <div class="skill">Node.js</div>
+          <div class="skill">SQL / Bases de datos</div>
+          <div class="skill">Git</div>
+          <div class="skill">Microcontroladores / Arduino</div>
+        </div>
+      </section>
+      <section style="margin-top:18px">
+        <div class="section-title"><h3>Idiomas</h3></div>
+        <div class="muted">Español — Nativo · Inglés — Intermedio</div>
+      </section>
+    </section>
+    <aside class="card sidebar">
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <div>
+          <div class="section-title"><h3>Contacto</h3></div>
+          <div class="info">
+            <div class="chip">Ubicación: Monterrey, Nuevo León, México</div>
+            <div class="chip">Correo: saulosantiago03@gmail.com</div>
+            <div class="chip">
+              <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.762 2.239 5 5 5h14c2.762 0 5-2.238 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.268c-.966 0-1.75-.785-1.75-1.75s.784-1.75 1.75-1.75c.965 0 1.75.785 1.75 1.75s-.785 1.75-1.75 1.75zm13.5 11.268h-3v-5.604c0-1.337-.027-3.061-1.867-3.061-1.868 0-2.154 1.459-2.154 2.965v5.7h-3v-10h2.882v1.367h.041c.401-.76 1.379-1.561 2.84-1.561 3.04 0 3.6 2.003 3.6 4.609v5.585z"/></svg>
+              <a href="https://www.linkedin.com/in/saulo-santiago-galindo-5a702a385/" target="_blank">LinkedIn</a>
+            </div>
+            <div class="chip">
+              <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.5v-1.9c-3.2.7-3.9-1.5-3.9-1.5-.5-1.2-1.2-1.5-1.2-1.5-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 .1.9 2.1 3.6 1.5 0-.8.4-1.4.8-1.8-2.6-.3-5.3-1.3-5.3-5.9 0-1.3.5-2.4 1.2-3.3-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.4 1.2a11.7 11.7 0 0 1 6.2 0c2.4-1.5 3.4-1.2 3.4-1.2.6 1.6.2 2.8.1 3.1.8.9 1.2 2 1.2 3.3 0 4.6-2.7 5.6-5.3 5.9.4.3.8 1 .8 2.1v3.2c0 .3.2.6.8.5a10.9 10.9 0 0 0 7.9-10.9c0-6.3-5.1-11.5-11.5-11.5z"/></svg>
+              <a href="https://github.com/SauloUT" target="_blank">GitHub</a>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="section-title"><h3>Intereses</h3></div>
+          <div class="muted">Desarrollo web, automatización, IoT, optimización de procesos, trabajo en equipo.</div>
+        </div>
+        <div>
+          <div class="section-title"><h3>Logros / Extras</h3></div>
+          <ul class="muted" style="margin:0;padding-left:18px">
+            <li>Presentación exitosa de proyectos integradores en la universidad.</li>
+            <li>Coordinación en equipo y uso de control de versiones en proyectos académicos.</li>
+          </ul>
+        </div>
+      </div>
+    </aside>
+  </main>
+  <div style="max-width:900px;margin:18px auto;color:var(--muted);font-size:13px">Consejo: guarda este archivo como <strong>cv_saulo_galindo.html</strong> y ábrelo en tu navegador. Si quieres, puedo exportarlo a PDF o ayudarte a personalizarlo con tu foto y datos reales.</div>
+</body>
+</html>
